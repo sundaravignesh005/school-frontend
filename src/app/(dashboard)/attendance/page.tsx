@@ -595,7 +595,7 @@ export default function AttendancePage() {
           <Card className="border border-slate-200 shadow-sm">
             <CardContent className="px-4 py-16">
               <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-50 text-3xl">
-                📋
+                 
               </div>
 
               <div className="mt-4 text-center">

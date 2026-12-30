@@ -5,12 +5,14 @@ export interface User {
   email: string;
   firstName: string;
   lastName: string;
-  roleId: {
+  // Mongoose may return an unpopulated ID or null when the referenced role
+  // was removed, so callers must not assume this is always a role object.
+  roleId?: string | {
     _id: string;
     name: string;
     description: string;
     permissions: string[];
-  };
+  } | null;
   isActive: boolean;
   createdAt: string;
 }

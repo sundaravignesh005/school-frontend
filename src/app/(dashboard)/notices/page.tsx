@@ -303,7 +303,7 @@ export default function NoticesPage() {
           <Card>
             <CardContent className="py-16">
               <div className="text-center">
-                <p className="text-6xl mb-4">📋</p>
+                <p className="text-6xl mb-4">   </p>
                 <p className="text-lg font-medium text-slate-900">
                   No notices yet
                 </p>

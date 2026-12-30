@@ -120,8 +120,10 @@ export default function UsersPage() {
                       </td>
                       <td className="px-4 py-3">{user.email}</td>
                       <td className="px-4 py-3">
-                        <span className={`px-2 py-1 rounded-full text-xs ${getRoleBadge(user.roleId.name)}`}>
-                          {user.roleId.name}
+                        <span className={`px-2 py-1 rounded-full text-xs ${getRoleBadge(typeof user.roleId === 'object' && user.roleId ? user.roleId.name : '')}`}>
+                          {typeof user.roleId === 'object' && user.roleId?.name
+                            ? user.roleId.name
+                            : 'Unassigned'}
                         </span>
                       </td>
                       <td className="px-4 py-3">
