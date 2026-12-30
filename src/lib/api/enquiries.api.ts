@@ -11,6 +11,7 @@ export interface Enquiry {
   parentName: string;
   parentPhone: string;
   parentEmail?: string;
+  address?: string;
   city?: string;
   state?: string;
   enquiryDate: string;

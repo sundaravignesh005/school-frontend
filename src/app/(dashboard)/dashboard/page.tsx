@@ -186,9 +186,9 @@ export default function DashboardPage() {
         limit: 1000,
       });
 
-      const enquiriesCount = Array.isArray(enquiriesResponse)
-        ? enquiriesResponse.length
-        : enquiriesResponse.total || 0;
+      // EnquiriesApi returns a plain array (unlike StudentsApi, which returns
+      // a paginated object), so count the matching rows directly.
+      const enquiriesCount = enquiriesResponse.length;
 
       setStats({
         totalStudents: studentsCount,
