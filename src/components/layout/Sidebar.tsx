@@ -195,8 +195,7 @@ export function Sidebar() {
 
   if (!user) return null;
 
-  const userRole =
-    typeof user.role === 'string' ? user.role : user.role?.name || '';
+  const userRole = user.role;
 
   const filteredNavItems = navItems.filter(item =>
     item.roles.includes(userRole)

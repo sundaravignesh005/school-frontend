@@ -378,6 +378,7 @@ export default function HomeworkPage() {
       await HomeworkApi.create({
         title,
         description,
+        classId: formData.classId,
         sectionId: formData.sectionId,
         subjectId: formData.subjectId,
         assignedDate: formData.assignedDate,

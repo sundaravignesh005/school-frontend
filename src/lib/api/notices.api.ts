@@ -14,11 +14,13 @@ export interface Notice {
 
 export interface CreateNoticeDto {
   title: string;
-  description: string;
-  priority: string;
+  content: string;
+  category: string;
   targetAudience: string;
-  validFrom: string;
-  validUntil?: string;
+  publishDate: string;
+  expiryDate?: string;
+  isActive: boolean;
+  targetClasses: string[];
 }
 
 export const NoticesApi = {
